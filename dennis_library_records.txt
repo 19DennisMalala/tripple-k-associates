@@ -1,0 +1,24 @@
+LIBRARY RECORDS
+
+
+Book Borrower Record
+
+1. Firstname of the borrower
+2. Lastname of the borrower
+3. Uniques ID of the borrower.
+4. Title of the borrowed book.
+5. ISBN of the borrowed book
+6. Date of borrowing
+7. Date of returning
+
+Sample record
+
+Book Borrow Record
+==================
+Firstname; Dave
+Lastname: Matasi
+Unique Id: 7984773984
+Book Title: Legend Magere
+ISBN: FGHJ679899
+Borrow Date: 02/02/2026
+Return Date: 23/02/2026
