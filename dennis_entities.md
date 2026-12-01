@@ -3,6 +3,7 @@
 ## ENTITIES 
 > Sample attributes for a Library System
 ## Furniture
+
 |  Furniture                                        |
 | --------------------------------------------------|
 | Attributes                      |        ID       |
@@ -17,6 +18,7 @@
 
 
 ## Book
+
 | Book                                              |
 |---------------------------------------------------|
 | Attributes                      | ID              |
@@ -29,6 +31,7 @@
 | DateAcquired                    |                 |
 
 ## Staff 
+
 | Staff                                             |
 |---------------------------------------------------|
 | Attributes                      |       ID        |
@@ -42,6 +45,7 @@
 | CurrentEmploymentStatus         |                 |
 
 ##  Borrower
+
 | Borrower                                          |
 |---------------------------------------------------|
 |Attributes                       |         ID      |
@@ -56,6 +60,7 @@
 
 
 ## Electronics 
+
 |  Electronics                                      |
 |---------------------------------------------------|
 | Atttributes                     |           ID    |
