@@ -4,9 +4,7 @@
 > Sample attributes for a Library System
 ## Furniture
 
-|  Furniture                                        |
-| --------------------------------------------------|
-| Attributes                      |        ID       |
+| Attributes                      |  Identifier     |
 |:-------------------------------:|:---------------:|
 | Name                            |                 |
 | Material                        |                 |
@@ -19,9 +17,7 @@
 
 ## Book
 
-| Book                                              |
-|---------------------------------------------------|
-| Attributes                      | ID              |
+| Attributes                      | Identifier      |
 |:-------------------------------:|:---------------:|
 | Title                           |                 |
 | ISBN                            |  Identifier     |
@@ -32,9 +28,7 @@
 
 ## Staff 
 
-| Staff                                             |
-|---------------------------------------------------|
-| Attributes                      |       ID        |
+| Attributes                      | Identifier      |
 |:-------------------------------:|:---------------:|
 | Firstname                       |                 |
 | Secondname                      |                 |
@@ -46,9 +40,7 @@
 
 ##  Borrower
 
-| Borrower                                          |
-|---------------------------------------------------|
-|Attributes                       |         ID      |
+|Attributes                       | Identifier      |
 |:-------------------------------:|:---------------:|
 | Firstname                       |                 |
 | Lastname                        |                 |
@@ -61,9 +53,7 @@
 
 ## Electronics 
 
-|  Electronics                                      |
-|---------------------------------------------------|
-| Atttributes                     |           ID    |
+| Atttributes                     |    Identifier   |
 |:-------------------------------:|:---------------:|
 | Name                            |                 |
 | Brand                           |                 |
