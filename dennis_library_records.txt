@@ -1,18 +1,9 @@
-LIBRARY RECORDS
+  		LAW FIRM LIBRARY RECORDS
 
 
 A. Book Borrower Record table
 ----------------------------
-1. Firstname of the borrower
-2. Lastname of the borrower
-3. Uniques ID of the borrower.
-4. Title of the borrowed book.
-5. ISBN of the borrowed book
-6. Date of borrowing
-7. Date of returning
-
-Sample record
-	Book Borrow Record
+	 Borrow Record
 	==================
 	Firstname; Dave
 	Lastname: Matasi
@@ -24,100 +15,83 @@ Sample record
 
 B. Staff Record table
 ---------------------
-1. Firstname 
-2. Lastname
-3. Unique employee Id
-4. Date of employment
-5. Department name
-6. Current status of employment
-7. Level of education
-
-Sample record 
-	Staff table
+	Staff records
 	====================
 	Firstname: Charles 
 	Lastname: Mathau
-	Unique Id: 789039030
-	Date of employment: 23/01/2027
-	Department name: IT
-	Current Employment status: PnP
+	UniqueId: 789039030
+	DateofEmployment: 23/01/2027
+	DepartmentName: IT
+        EmploymentStatus: PnP
 
 	Firstname: Mary
 	Lastname: Nduta
-	Unique Id: 7809843733
-	Date of employment: 23/01/2027
-	Department name: HR
-	Current Employment status: Internship
+	UniqueId: 7809843733
+	DateofEmployment: 23/01/2027
+	DepartmentName: HR
+	EmploymentStatus: Internship
 
 C. Book table
 --------------
-1. Title
-2. Unique Id/ISBN
-3. Date acquired
-4. Available
-5. Genre
-6. Author
-
 Sample Book table
 
-	Book table
+	Book records
 	================
 	Title: The horse vs donkey
 	ISBN: TYUI47FJKDK
-	Date acquired: 23/12/2009
+	DateAcquired: 23/12/2009
 	Available: false
 	Genre: Fiction
 	Author: Kali Leges
 
+	Title: The Ever Moving Money
+	ISBN: YFDJBF78E
+	DateAcquired: 23/12/2009
+	Available: true
+	Genre: Finance
+	Author: Kena Kweya
 
 D. Furniture records
 ---------------------
-1. Name
-2. Date acquired
-3. Material
-4. State
-5. Location
-6. Sticker Id
-
 Sample Furniture record
-	Furniture records
+	Furnitures  record
 	========================
 	Name: chair
-	Date acquired: 23/02/2013
+	DateAcquired: 23/02/2013
 	Material: Plastic
 	State: broken
 	Location: entrance 2
-	Sticker Id: CHIW6892	
+	BarcodeId: CHIW6892	
 
 	Name: Table
-	Date acquired: 24/12/2020
+	DateAcquired: 24/12/2020
 	Material: Wooden
 	State: Fit
 	Location: HR desk
-	Sticker Id: TBL484HR
+	StickerId: TBL484HR
 
 E. Electronics record
 -----------------------
-1. Name
-2. Brand
-3. Date acquired
-4. Sticker Id
-5. State
-6. Functional
-
 Sample electronic record
-	Electronic record
+	Electronics record
 	===========================
 	Name: Monitor
 	Brand: Lenovo
-	Date acquired: 12/03/2020
-	Sticker Id: MN90L
+	DateAcquired: 12/03/2020
+	BarcodeId: MN90L
 	State: Brand New
 	Functional: true
 
 	Name: Laptop
 	Brand: HP
-	Date acquired: 12/03/2019
-	Sticker Id: LP637DE
+	DateAcquired: 12/03/2019
+	BarcodeId: LP637DE
 	State: Refurbished
+	Functional: true
+	
+	Name: Printer
+	Brand: Lenovo
+	DateAquired: 23/02/2023
+	BarcodeID: RURIRIRUEUU
+	State: New
 	Functional: true
