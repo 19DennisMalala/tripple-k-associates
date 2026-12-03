@@ -1,21 +1,23 @@
-# LIBRARY RECORDS
+#                                          LAW FIRM LIBRARY ENTITIES
 
 ## ENTITIES 
-> Sample attributes for a Library System
-## Furniture
+> Sample attributes for a Law Firm Library Database.
+
+## furnitures
 
 | Attributes                      |  Identifier     |
 |:-------------------------------:|:---------------:|
+| StaffId                         | ForeignKey      |
 | Name                            |                 |
 | Material                        |                 |
 | Location                        |                 |
-| StickerID                       |   Identifier    |
+| BarcodeId                       |   Identifier    |
 | State                           |                 |
 | DateAcquired                    |                 |
+| StaffId                         |    Foreign Key  |
 
 
-
-## Book
+## books
 
 | Attributes                      | Identifier      |
 |:-------------------------------:|:---------------:|
@@ -23,40 +25,54 @@
 | ISBN                            |  Identifier     |
 | Genre                           |                 |
 | Author                          |                 |
-|  Availability                   |                 |
+|  Available                      |                 |
 | DateAcquired                    |                 |
 
-## Staff 
+## staffs 
 
 | Attributes                      | Identifier      |
 |:-------------------------------:|:---------------:|
 | Firstname                       |                 |
-| Secondname                      |                 |
-| UniquesID                       |    Identifier   |
+| Lastname                        |                 |
+| UniqueID                        |    Identifier   |
+| SocialNo                        |  Identifier     |
 | Email                           |                 |
-|  Department                     |                 |
+|  DepartmentName                 |                 |
 | DateofEmployment                |                 |
-| CurrentEmploymentStatus         |                 |
+| EmploymentStatus                |                 |
 
-##  Borrower
+##  borrows
 
 |Attributes                       | Identifier      |
 |:-------------------------------:|:---------------:|
-| Firstname                       |                 |
-| Lastname                        |                 |
-| UniquedID                       |      Identifier |
-| BorrowedBookISBN                |                 |
-| BorrowedBookTitle               |                 |
+| BorrowersId                     |     ForeignKey  |
+| UniqueId                        |  Identifier     |
+| BorrowedBookISBN                |     ForeignKey  |
+| BorrowedBookTitle               |    ForeignKey   |
 | BorrowingDate                   |                 |
 | ReturningDate                   |                 |
 
 
-## Electronics 
+## electronics 
 
 | Atttributes                     |    Identifier   |
 |:-------------------------------:|:---------------:|
+| StaffId                         | Foreignkey      |
 | Name                            |                 |
 | Brand                           |                 |
-| StickerID                       |  Identifier     |
+| BarcodeId                       |  Identifier     |
 | State                           |                 |
 | Functional                      |                 |
+| DateAcquired                    |                 |
+
+## borrowers
+
+| Attribute                       |  Identifier     |
+|:-------------------------------:|:---------------:|
+| Firtname                        |                 |
+| Lastname                        |                 |
+| UniqueId                        | Identifier      |
+| Phone                           |                 |
+| SocialId                        | Identifier      |
+| Email                           |                 |
+| DateRegistered                  |                 |
